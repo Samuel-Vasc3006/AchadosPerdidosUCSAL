@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+        <TextView android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/header_block" android:gravity="center" android:text="CADASTRAR ITEM" android:textColor="#FFF8D9" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:layout_marginBottom="8dp" android:text="Adicione um item ao inventário" android:textColor="@color/text_secondary" android:textStyle="bold" />
+        <TextView android:id="@+id/txtPermissaoCamera" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="7dp" android:background="@drawable/status_panel" android:padding="7dp" android:text="CÂMERA: PERMISSÃO NÃO CONCEDIDA" android:textColor="@color/red_status" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/editNome" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="6dp" android:background="@drawable/input_bg" android:hint="Nome do item" android:paddingHorizontal="12dp" android:textColor="@color/text_dark" android:textColorHint="@color/text_secondary" />
+        <EditText android:id="@+id/editDescricao" android:layout_width="match_parent" android:layout_height="78dp" android:layout_marginBottom="6dp" android:background="@drawable/input_bg" android:gravity="top|start" android:hint="Descrição" android:padding="12dp" android:textColor="@color/text_dark" android:textColorHint="@color/text_secondary" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:layout_marginBottom="5dp" android:text="CONSULTA DE CEP" android:textColor="@color/text_dark" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <EditText android:id="@+id/editCep" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:autofillHints="postalCode" android:background="@drawable/input_bg" android:hint="CEP (8 números)" android:inputType="number" android:maxLength="8" android:paddingHorizontal="12dp" android:textColor="@color/text_dark" android:textColorHint="@color/text_secondary" />
+            <Button android:id="@+id/btnBuscarCep" android:layout_width="130dp" android:layout_height="48dp" android:layout_marginStart="6dp" android:background="@drawable/btn_outline" android:backgroundTint="@null" android:stateListAnimator="@null" android:text="BUSCAR CEP" android:textColor="#FFF8D9" android:textSize="12sp" android:textStyle="bold" />
+        </LinearLayout>
+        <ProgressBar android:id="@+id/progressoCep" android:layout_width="28dp" android:layout_height="28dp" android:layout_gravity="center_horizontal" android:layout_marginTop="4dp" android:visibility="gone" />
+        <TextView android:id="@+id/txtStatusCep" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="3dp" android:textColor="@color/text_secondary" android:textSize="12sp" android:textStyle="bold" />
+        <EditText android:id="@+id/editLocal" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="6dp" android:background="@drawable/input_bg" android:hint="Local / endereço (pode editar)" android:paddingHorizontal="12dp" android:textColor="@color/text_dark" android:textColorHint="@color/text_secondary" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <EditText android:id="@+id/editData" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/input_bg" android:hint="Data (dd/mm/aaaa)" android:paddingHorizontal="12dp" android:textColor="@color/text_dark" android:textColorHint="@color/text_secondary" />
+            <Spinner android:id="@+id/spinnerTipo" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="4dp" android:background="@drawable/input_bg" android:paddingHorizontal="8dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:orientation="horizontal">
+            <com.example.achadosperdidosucsal.LeafButton android:id="@+id/btnFoto" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="FOTO" android:textColor="#FFF8D9" android:textStyle="bold" />
+            <Button android:id="@+id/btnVideo" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="4dp" android:background="@drawable/btn_outline" android:backgroundTint="@null" android:stateListAnimator="@null" android:text="VÍDEO" android:textColor="#FFF8D9" android:textStyle="bold" />
+        </LinearLayout>
+        <TextView android:id="@+id/txtMidia" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:background="@drawable/status_panel" android:padding="7dp" android:text="Nenhuma mídia selecionada" android:textColor="@color/text_secondary" android:textSize="13sp" android:textStyle="bold" />
+        <com.example.achadosperdidosucsal.LeafButton android:id="@+id/btnSalvar" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="9dp" android:text="SALVAR NO INVENTÁRIO" android:textColor="#FFF8D9" android:textStyle="bold" />
+        <Button android:id="@+id/btnCancelar" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="5dp" android:layout_marginBottom="10dp" android:background="@drawable/btn_outline" android:backgroundTint="@null" android:stateListAnimator="@null" android:text="VOLTAR" android:textColor="#FFF8D9" android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

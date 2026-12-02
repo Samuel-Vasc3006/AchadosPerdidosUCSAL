@@ -1,0 +1,3 @@
+<resources>
+    <color name="blue_primary">#4F7D2B</color><color name="blue_dark">#2F4F1F</color><color name="blue_light">#D8F2A8</color><color name="white">#FFF8D9</color><color name="text_dark">#2B2418</color><color name="text_secondary">#5B523D</color><color name="green_status">#3F8F2F</color><color name="red_status">#B94932</color><color name="grass_light">#B9F06B</color><color name="grass">#73B92C</color><color name="grass_dark">#3C7D23</color><color name="dirt">#7A5A35</color><color name="dirt_dark">#4E3925</color><color name="stone">#817B6E</color><color name="sand">#E7D59A</color><color name="cream">#FFF8D9</color>
+</resources>

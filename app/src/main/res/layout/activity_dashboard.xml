@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raizDashboard"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_screen"
+    android:padding="16dp">
+    <TextView android:id="@+id/txtTitulo" android:layout_width="match_parent" android:layout_height="50dp" android:gravity="center" android:text="ACHADOS &amp; PERDIDOS" android:textSize="21sp" android:textStyle="bold" android:textColor="#FFF8D9" android:background="@drawable/header_block" />
+    <TextView android:id="@+id/txtUsuario" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Matrícula" android:textStyle="bold" android:textColor="@color/text_secondary" android:background="@drawable/status_panel" android:padding="9dp" android:layout_marginTop="10dp" />
+    <com.example.achadosperdidosucsal.LeafButton android:id="@+id/btnNovoItem" android:layout_width="match_parent" android:layout_height="52dp" android:text="+ NOVO ITEM" android:textAllCaps="false" android:textColor="#FFF8D9" android:textStyle="bold" android:layout_marginTop="12dp" />
+    <com.example.achadosperdidosucsal.LeafButton android:id="@+id/btnMapa" android:layout_width="match_parent" android:layout_height="52dp" android:text="MAPA / GPS" android:textAllCaps="false" android:textColor="#FFF8D9" android:textStyle="bold" android:layout_marginTop="8dp" />
+    <EditText android:id="@+id/editBusca" android:layout_width="match_parent" android:layout_height="52dp" android:hint="Procurar no inventário..." android:background="@drawable/input_bg" android:paddingHorizontal="13dp" android:textColor="@color/text_dark" android:textColorHint="@color/text_secondary" android:layout_marginTop="12dp" />
+    <com.example.achadosperdidosucsal.LeafButton android:id="@+id/btnBuscar" android:layout_width="match_parent" android:layout_height="50dp" android:text="BUSCAR" android:textAllCaps="false" android:textColor="#FFF8D9" android:textStyle="bold" android:layout_marginTop="7dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="INVENTÁRIO DE ITENS" android:textStyle="bold" android:textColor="@color/text_dark" android:layout_marginTop="15dp" android:layout_marginBottom="6dp" />
+    <ListView android:id="@+id/listaItens" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:divider="@android:color/transparent" android:dividerHeight="9dp" />
+    <TextView android:id="@+id/txtVazio" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="INVENTÁRIO VAZIO
+Nenhum item cadastrado." android:textStyle="bold" android:textColor="@color/text_secondary" android:visibility="gone" />
+</LinearLayout>
